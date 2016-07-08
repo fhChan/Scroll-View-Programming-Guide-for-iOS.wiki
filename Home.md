@@ -1,1 +1,9 @@
-Welcome to the Scroll-View-Programming-Guide-for-iOS wiki!
+# iOS滚动视图编程指南
+* [简介](http://idup.club/doku.php?id=scroll-view-programming-guide-for-ios:introduction)
+* [创建和配置滚动视图](http://idup.club/doku.php?id=scroll-view-programming-guide-for-ios:creating_and_configuring_scroll_views)
+* [滚动滚动视图的内容](http://idup.club/doku.php?id=scroll-view-programming-guide-for-ios:scrolling_the_scroll_view_content)
+* [使用捏合手势的基础缩放](http://idup.club/doku.php?id=scroll-view-programming-guide-for-ios:basic_zooming_using_the_pinch_gestures)
+* [通过轻触进行缩放](http://idup.club/doku.php?id=scroll-view-programming-guide-for-ios:zooming_by_tapping)
+* [使用翻页模式滚屏](http://idup.club/doku.php?id=scroll-view-programming-guide-for-ios:scrolling_using_paging_mode)
+* [嵌套滚动视图](http://idup.club/doku.php?id=scroll-view-programming-guide-for-ios:nesting_scroll_views)
+* [修订记录](http://idup.club/doku.php?id=scroll-view-programming-guide-for-ios:revision_history)
